@@ -1,5 +1,5 @@
 {
-    "version": "0.16.4",
+    "version": "0.16.5",
     "description": "Terminal UI for tracking Future Forex arbitrage cycle returns",
     "homepage": "https://github.com/wolffshots/fftui",
     "license": "MIT",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wolffshots/fftui/releases/download/v0.16.4/fftui_v0.16.4_windows_amd64.exe#/fftui.exe",
-            "hash": "cd43f1c24a47ac7e31fa1bcf58d069d9f181e5728f62758be3d44d2fbfe5a18c"
+            "url": "https://github.com/wolffshots/fftui/releases/download/v0.16.5/fftui_v0.16.5_windows_amd64.exe#/fftui.exe",
+            "hash": "141b6a5cb299f1b02cc4f1e5c5ab5cd3b36fe035bd055376f2a9fe1789f44df1"
         }
     },
     "bin": "fftui.exe",
